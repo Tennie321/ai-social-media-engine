@@ -1,0 +1,44 @@
+{
+  "product_name": "AI Social Media Content Engine",
+  "version": "1.0.0",
+  "date": "2026-07-05",
+  "type": "Python CLI tool",
+  "format": "Python script (runs on Python 3.8+)",
+  "description": "A comprehensive CLI tool that transforms any long-form content (blogs, transcripts, case studies, podcasts, research) into platform-optimized social media posts for LinkedIn, Twitter/X, Instagram, TikTok, and email newsletters.",
+  "features": [
+    "5 platform generators: LinkedIn, Twitter/X, Instagram, TikTok, Newsletter",
+    "5 content type processors: blog post, podcast, case study, video transcript, research report",
+    "Interactive mode with real-time content → social conversion",
+    "Batch mode for processing entire content libraries",
+    "Demo mode with 3 built-in sample contents (blog, case study, podcast)",
+    "Hook library with 10 variants, framework templates, and CTA generators",
+    "Smart key point extraction from source content",
+    "Zero dependencies — runs on Python 3.8+",
+    "JSON output for integration with other tools",
+    "CSV export for content calendar planning"
+  ],
+  "price_standalone": "$14",
+  "price_bundle": "$37 (AI Revenue Toolkit bundle — 36% off $58)",
+  "file": "social_media_engine.py",
+  "file_size_bytes": 29104,
+  "complementary_products": [
+    "Cold Email Swipe File PRO ($19)",
+    "AI Agency Growth Playbook ($17)",
+    "AI Sales Prompts Pack ($12)"
+  ],
+  "target_audience": [
+    "AI automation agency owners doing content marketing",
+    "Freelance social media managers",
+    "Content creators repurposing long-form content",
+    "Small business owners managing their own marketing",
+    "Agencies wanting a repeatable content system"
+  ],
+  "monetization_paths": [
+    "Gumroad download at $14 standalone",
+    "AI Revenue Toolkit bundle inclusion at $37",
+    "Free tier (limited) as email capture lead magnet",
+    "Wholesale to agencies at $8/unit (50+ qty)"
+  ],
+  "landing_page_url": "https://tennie321.github.io/ai-social-media-engine/",
+  "repo_url": "https://github.com/Tennie321/ai-social-media-engine"
+}
